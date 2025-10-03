@@ -1,4 +1,16 @@
+# Python
 __pycache__/
-*.py[cod]
-venv/
-.myyenv/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+
+# Virtual environment
+myyenv/
+
+# VSCode
+.vscode/
+
+# Environment variables
+.env
